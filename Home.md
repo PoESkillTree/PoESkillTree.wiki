@@ -1,4 +1,7 @@
+PoESkillTree - An Unofficial Offline Skilltree Calc
+============
 
+###Change Log:
 * 2014-11-12 - v2.0.1
   * General
 	* Fixed UpdateDB now uses .NET 4.0 instead of .NET 4.5
