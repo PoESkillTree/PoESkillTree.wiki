@@ -5,3 +5,6 @@
 * On GitHub site create Release with same tag as *AppVersionString* is set to in Version resource file.
   * Attach released package from *WPFSKillTree\dist* directory.
 * Run *dist-clean.bat* from *WPFSKillTree* project directory to clean up *dist* work directory and Release build files.
+
+Regarding, version strings and Git tags. They should not contain underscores (_). Underscore in front of letter in Label element of AboutWindow.xml is not displayed.
+So pre-releases or release canditates should be tagged X.Y.Zpre1, X.Y.Zpre2 or X.Y.Zrc1 and such (no underscores and dashes).
