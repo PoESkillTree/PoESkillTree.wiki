@@ -2,6 +2,36 @@ PoESkillTree - An Unofficial Offline Skilltree Calc
 ============
 
 ###Change Log:
+* 2014-12-29 - 2.1.1
+  * **Character Sheet**
+    * Acrobatics fixed
+    * New gems added
+    * Some notables were causing crashes, these are now fixed
+    * Spiked Shield has been fixed
+  * **Skilltree**
+    * PoEURL button is now asynchronous, meaning the program wont hang if the server is slow to respond
+    * All stats are now filtered
+         * Block has been moved to it's own category 
+         * Hybrid stats are no longer split (This may change in the future but for now hybrid stats will not be split)
+    *  Skill Highlighted nodes now has a loading mouse cursor 
+         * This has also been made much more efficient
+    * Int, Dex, and Str have been added the the starting wheels 
+  * **General**
+   * New Icon thanks to [NadenOfficial] (https://www.reddit.com/user/NadenOfficial)
+   * Help Window has been improved a bit
+   * **Auto Updater** has now been added
+         * This requires an internet connection
+         * Can be accessed via the menu **Help > Check for Updates**
+    * Message Boxes have been updated to a metro theme thanks to @nastynyan
+    * Some error handling for copying stats to clipboard was added
+* 2014-12-11 - 2.1.1pre3
+  * Fix to "Skill highlighted nodes"
+* 2014-12-09 - 2.1.1pre2
+  * Skill highlighted nodes now runs exponentially faster
+  * When pasting in a skilltree url it will remove new lines, spaces, and tabs this will fix some problems that people were having when copying skilltrees
+* 2014-12-08 - 2.1.1pre1
+  * Class switching will no longer reset the tree if the class you are trying to switch to is connected to the current tree.
+    * This means if you have a Witch starting node connected to a Shadow starting node then using the drop down menu you can switch to a Shadow from a Witch without the tree resetting.
 * 2014-11-12 - v2.0.1
   * General
 	* Fixed UpdateDB now uses .NET 4.0 instead of .NET 4.5
