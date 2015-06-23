@@ -19,6 +19,7 @@ Required steps:
 * Edit *Properties\Version.resx* and set *ProductName* to new product name (e.g. PoESkillTree 2, PoESkillTree - The Awakening, etc.).
   * Don't use already released product name.
   * Don't use invalid characters for file or folder name. The *ProductName* is being used also as folder name.
+  * Product name must contain "PoESkillTree" string (case-insensitive) for "Check for Updates" function to work.
 * Continue with steps required for **Update release**.
 
 ***
