@@ -4,7 +4,7 @@
 
 We now use the dialog system from MahApps.Metro for all kinds of dialogs. This article should give a you a quick introduction to opening and writing dialogs. At the bottom you'll also find a few general tips on using the MVVM pattern in our code base.
 
-This is how they look like:
+This is how they look:
 [[images/metroDialog.png]]
 
 The main difference from an implementation view point is that these are not real dialogs but just overlays that are opened using `async/await`. That means, if you want your code to only resume once the dialog is closed, you have to `await` the call. This will lead to `async/await` propagating all the way up your code (generally up to an event handler), but that isn't a bad thing at all.
@@ -124,7 +124,18 @@ Some notes and tips (examples for most of these can be found in the two mentione
     d:DataContext="{d:DesignInstance viewModels:SettingsMenuViewModel}">
 ```
 - You can specify the title of the dialog by setting `DisplayName` in your view model.
-- Button clicks and the like should generally not be handled with event handlers but with commands, if possible, so the code-behind of your view optimally contains no custom code at all. Commands are properties that implement `ICommand`. One implementation that uses a function passed as constructor parameter is `RelayCommand`. For an example, see `DownloadItemsViewModel.OpenInBrowserCommand`. They are used in xaml with a Binding on your Button: `<Button Command="{Binding OpenInBrowserCommand}">`. You can optionally pass a parameter to the command and provide a function that returns whether the command can currently be executed.
+- Button clicks and the like should generally not be handled with event handlers but with commands, if possible, so the code-behind of your view optimally contains no custom code at all. Commands are properties that implement `ICommand`. One implementation that uses a function passed as constructor parameter is `RelayCommand`. They are used in xaml with a Binding on your Button: `<Button Command="{Binding OpenInBrowserCommand}">`. You can optionally pass a parameter to the command and provide a function that returns whether the command can currently be executed. Example:
+```csharp
+        private RelayCommand _openInBrowserCommand;
+        public ICommand OpenInBrowserCommand
+        {
+            get
+            {
+                return _openInBrowserCommand ??
+                       (_openInBrowserCommand = new RelayCommand(param => Process.Start(ItemsLink)));
+            }
+        }
+```
 - If your dialog needs to do something when it's closed, add that code to the `RequestsClose` event. For example, handlers on persistent data objects (like `PoEBuild`) should be removed once the dialog is closed:
 ```csharp
         public DownloadItemsViewModel(PoEBuild build)
