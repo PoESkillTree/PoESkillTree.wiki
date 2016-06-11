@@ -1,7 +1,5 @@
 # How To: Use the new dialog system
 
-**Becomes active once #322 is merged**
-
 We now use the dialog system from MahApps.Metro for all kinds of dialogs. This article should give a you a quick introduction to opening and writing dialogs. At the bottom you'll also find a few general tips on using the MVVM pattern in our code base.
 
 This is how they look:
