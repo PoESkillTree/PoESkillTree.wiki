@@ -13,6 +13,7 @@ There were so many changes I probably missed something.
   reset can be set in the settings (through Edit -> Settings).
 - Program creates a log file in its directory (`logs/main.log`) that may contain useful
   information for bug reports.
+- Performance of interacting with the skill tree has been majorly improved. (@EmmittJ)
 
 #### Dialog UI improvements
 
