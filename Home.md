@@ -14,6 +14,8 @@ There were so many changes I probably missed something.
 - Program creates a log file in its directory (`logs/main.log`) that may contain useful
   information for bug reports.
 - Performance of interacting with the skill tree has been majorly improved. (@EmmittJ)
+- Code of submodules has been moved into the repository so this project is easier to
+  setup and compile (@l0g0sys)
 
 #### Dialog UI improvements
 
