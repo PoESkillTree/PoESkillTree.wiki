@@ -16,6 +16,8 @@ There were so many changes I probably missed something.
 - Performance of interacting with the skill tree has been majorly improved. (@EmmittJ)
 - Code of submodules has been moved into the repository so this project is easier to
   setup and compile (@l0g0sys)
+- Support changed affixes (change from `#-#` to `# to #`). Old items are
+  converted so this also works before Atlas of Worlds.
 
 #### Dialog UI improvements
 
