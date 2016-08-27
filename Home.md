@@ -28,7 +28,8 @@ There were so many changes I probably missed something.
 
 - Improved look of "Passive Tree" and "Equipment" tabs.
 - More intuitive Download Items and Download Stash windows.
-- Up to date Affixes and base items (using Exilemods and the Wiki).
+- Up to date affixes, gems and base items (using Exilemods and the Wiki).
+  - Some not yet used information about gems is also parsed (@rasmuskl)
 - Level and attribute requirements in tooltips of crafted items.
 - On-the-fly downloading of images for unknown base items and unique items can
   be enabled in the settings (Edit -> Settings -> Automatically download missing item images).
