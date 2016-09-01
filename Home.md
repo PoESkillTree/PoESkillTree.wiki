@@ -7,7 +7,9 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 
 ### Bug fixes
 
-- Fixed help windows stating settings are under wrong menu entry (@SpaceOgre)
-- Fixed attribute grouping for "Damage with Weapons Penetrate..." (@SpaceOgre)
+- Fixed help windows stating settings are under wrong menu entry. (@SpaceOgre)
+- Fixed attribute grouping for "Damage with Weapons Penetrate...". (@SpaceOgre)
+- Fixed "Evasion Rating" of crafted items incorrectly being labeled "Evasion". (@brather1ng)
+- Fixed crafted items with movement speed penalty having it listed two times. (@brather1ng)
 
 
