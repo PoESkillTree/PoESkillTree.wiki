@@ -15,7 +15,7 @@ The new product release is required when compatibility with previous release is 
 
 Required steps:
 * Edit *Properties\Version.resx* and set *AppId* to new GUID in Registry Format (i.e. {xxxxxxxx-xxxx…xxx}).
-  * To generate new GUID use Visual Sudio's **Create GUID** tool in **TOOLS** menu.
+  * To generate new GUID use VS CLI tool **GUIDGEN.EXE** and choose **4) Registry Format {...}**.
 * Edit *Properties\Version.resx* and set *ProductName* to new product name (e.g. PoESkillTree 2, PoESkillTree - The Awakening, etc.).
   * Don't use already released product name.
   * Don't use invalid characters for file or folder name. The *ProductName* is being used also as folder name.
