@@ -12,5 +12,6 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 - Fixed "Evasion Rating" of crafted items incorrectly being labeled "Evasion". (@brather1ng)
 - Fixed crafted items with movement speed penalty having it listed two times. (@brather1ng)
 - Fixed about window hiding information with small program window heights. (@brather1ng)
+- Fixed cases where the tree generator window could not be opened again. (@brather1ng)
 
 
