@@ -6,6 +6,7 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 ### Features and Changes
 
 - Added new Atlas of Worlds base items.
+- Added ascendancy class icons. (@SpaceOgre)
 
 ### Bug fixes
 
