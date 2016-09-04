@@ -7,6 +7,8 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 
 - Added new Atlas of Worlds base items.
 - Added ascendancy class icons. (@SpaceOgre)
+- It is now possible to filter builds by ascendancy class. (@SpaceOgre)
+- The "Filter:" text have been replaced by an icon to save space. (@SpaceOgre)
 
 ### Bug fixes
 
