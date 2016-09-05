@@ -21,5 +21,6 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 - Fixed cases where the tree generator window could not be opened again. (@brather1ng)
 - Fixed base items without properties missing their implicits (jewellery and quivers). (@brather1ng)
 - Fixed menu shortcut not shown for "Copy PoEUrl link to Clipboard". (@SpaceOgre)
+- Fixed that turning on then off skill tree comparison still compares the tree. (@SpaceOgre)
 
 
