@@ -22,5 +22,7 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 - Fixed base items without properties missing their implicits (jewellery and quivers). (@brather1ng)
 - Fixed menu shortcut not shown for "Copy PoEUrl link to Clipboard". (@SpaceOgre)
 - Fixed that turning on then off skill tree comparison still compares the tree. (@SpaceOgre)
+- Fixed some " while holding a Shield" and " while Dual Wielding or holding a Shield" mods not being applied. (@brather1ng)
+- Fixed Juggernaut ascendancy passive "Unbreakable" not applying its double armour effect. (@brather1ng)
 
 
