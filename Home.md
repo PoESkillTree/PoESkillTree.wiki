@@ -5,6 +5,7 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 
 ### Features and Changes
 
+- Builds are now organized in a folder structure as separate files. They can be shared and are organized hierarchically in folders. For more information, see [#362](https://github.com/EmmittJ/PoESkillTree/pull/362). (@brather1ng)
 - Added new Atlas of Worlds base items.
 - Added ascendancy class icons. (@SpaceOgre)
 - It is now possible to filter builds by ascendancy class. (@SpaceOgre)
