@@ -25,5 +25,6 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 - Fixed that turning on then off skill tree comparison still compares the tree. (@SpaceOgre)
 - Fixed some " while holding a Shield" and " while Dual Wielding or holding a Shield" mods not being applied. (@brather1ng)
 - Fixed Juggernaut ascendancy passive "Unbreakable" not applying its double armour effect. (@brather1ng)
+- Fixed crash when items with the mod "#% increased Accuracy Rating with <not a weapon type>" are imported. (@brather1ng)
 
 
