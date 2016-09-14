@@ -6,6 +6,7 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 ### Features and Changes
 
 - Builds are now organized in a folder structure as separate files. They can be shared and are organized hierarchically in folders. For more information, see [#362](https://github.com/EmmittJ/PoESkillTree/pull/362). (@brather1ng)
+- Tagged nodes and Tree Generator settings are saved as part of the current build. (@brather1ng)
 - Added new Atlas of Worlds base items.
 - Added ascendancy class icons. (@SpaceOgre)
 - It is now possible to filter builds by ascendancy class. (@SpaceOgre)
@@ -25,6 +26,6 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 - Fixed that turning on then off skill tree comparison still compares the tree. (@SpaceOgre)
 - Fixed some " while holding a Shield" and " while Dual Wielding or holding a Shield" mods not being applied. (@brather1ng)
 - Fixed Juggernaut ascendancy passive "Unbreakable" not applying its double armour effect. (@brather1ng)
-- Fixed crash when items with the mod "#% increased Accuracy Rating with <not a weapon type>" are imported. (@brather1ng)
+- Fixed a crash when items with the mod "#% increased Accuracy Rating per Frenzy Charge" are imported. (@brather1ng)
 
 
