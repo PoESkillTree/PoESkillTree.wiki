@@ -13,6 +13,12 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 - The "Filter:" text have been replaced by an icon to save space. (@SpaceOgre)
 - Fading animation for dialogs have been removed. (@SpaceOgre)
 - Builds, settings and other persistent data can optionally be removed when uninstalling. (@brather1ng)
+- Improvements to the Skill Tree Generator UI: (@brather1ng)
+  - The old "Skill Tagged Nodes" menu entry is now in the generator window as a new tab with an explanation text.
+  - Both tabs ("Tagged Nodes" and "Advanced") have their own settings and can be directly executed through new menu entries and keyboard shortcuts.
+  - Removed "only search in current tree" and "current tree as initial solution" settings.
+  - Moved the "Nodes" submenu to the top level.
+  - Improved the general UI of the Skill Tree Generator window.
 
 ### Bug fixes
 
