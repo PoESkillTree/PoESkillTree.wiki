@@ -19,6 +19,7 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
   - Removed "only search in current tree" and "current tree as initial solution" settings.
   - Moved the "Nodes" submenu to the top level.
   - Improved the general UI of the Skill Tree Generator window.
+- Add Ctrl++ and Ctrl+- as valid hotkeys for zooming in/out (@EmmittJ) 
 
 ### Bug fixes
 
