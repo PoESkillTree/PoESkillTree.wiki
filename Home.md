@@ -35,5 +35,6 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 - Fixed some " while holding a Shield" and " while Dual Wielding or holding a Shield" mods not being applied. (@brather1ng)
 - Fixed Juggernaut ascendancy passive "Unbreakable" not applying its double armour effect. (@brather1ng)
 - Fixed a crash when items with the mod "#% increased Accuracy Rating per Frenzy Charge" are imported. (@brather1ng)
-
+- Fixed an issue where Energy Shield Recharge Rate and Delay weren't calculated correctly
+- Fixed an issue where #% of Life Regenerated per second wasn't being used in the Character Sheet calculation
 
