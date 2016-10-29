@@ -11,4 +11,5 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 ### Bug fixes
 
 - Fixed crash on loading builds not starting with https://www.pathofexile.com/passive-skill-tree/ or containing query parameters. (@brather1ng)
+- Fixed crash when converting old PersistentData.xml with duplicate build names. (@brather1ng)
 
