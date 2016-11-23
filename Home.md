@@ -7,7 +7,9 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 
 * Add possibility to load tree as new build. "Load Tree" button is now a Split Button that allows trees to be loaded as a new build. (@brather1ng)
 * Add revert option when opening current build. "Discard Changes" context menu entry functionality has been added as double click (and Enter) action on the current build. Discarding through this must be confirmed via a dialog. (@brather1ng)
+
 ### Bug fixes
+
 * Importing a build from fullscreen URL causes crash #401 (@spaceogre)
 * Fix OK button in new build naming dialog having an unintentional error border #403 (@brather1ng)
 
