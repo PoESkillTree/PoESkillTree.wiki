@@ -8,6 +8,7 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 * Cut/Copy/Paste build context menu entries and keyboard shortcuts additionally work with the actual clipboard. Builds are stored in the clipboard as XML text. (@brather1ng)
   * This can be used for build sharing: Copy a build from the program and paste the text somewhere online. Others can then paste that text into the program.
   * Added menu entries for exporting the current build to the clipboard and importing a new current build from the clipboard.
+* Added Import Items/Stash buttons to equipment tab. (@brather1ng)
 
 ### Bug fixes
 
