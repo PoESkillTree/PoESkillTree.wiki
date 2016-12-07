@@ -13,7 +13,7 @@ If you ever need to copy your builds and you used the normal installer then foll
 2. Open `run` and type `%appdata%`
 3. Find the folder that is named `PoESkillTree - Ascendancy` or something similar
 4. Copy PersistentData.xml (this is your build file) 
-5. Paste this file in the new `%appdata` folder `PoESkillTree - Atlas of Worlds`
+5. Paste this file in the new AppData folder `PoESkillTree - Atlas of Worlds`
 
 ### Portable Install:
 1. Find the folder where you run PoESkillTree.exe from
