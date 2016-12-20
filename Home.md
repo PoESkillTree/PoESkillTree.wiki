@@ -15,3 +15,4 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 * Fixed dexterity counting towards the "#% increased Evasion Rating" tree generator pseudo attribute when Iron Reflex is skilled. (@brather1ng)
 * Fixed build folder expanded/collapsed state not being saved often enough. (@brather1ng)
 * Fixed portable installations not using relative build save paths and therefore not really being portable. (@brather1ng)
+* Fixed attribute filter not being reapplied when cleared while Regex is enabled. (@brather1ng)
