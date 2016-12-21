@@ -9,3 +9,5 @@ This page helps to solve a frequently occuring crash. If PoESkillTree crashes on
 3. Open the zip and copy the contents of `PoESkillTree/Data/PseudoAttributes`
 4. Paste these into the directory mentioned in the debug.txt (`C:\Users\UserName\AppData\Roaming\PoESkillTree - Atlas of Worlds\Data\PseudoAttributes`)
 5. Start PoESkillTree and it should no longer crash
+
+We don't know what causes this crash, so we can't fix it atm.
