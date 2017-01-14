@@ -10,6 +10,7 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
   * Added menu entries for exporting the current build to the clipboard and importing a new current build from the clipboard.
 * Added Import Items/Stash buttons to equipment tab. (@brather1ng)
 * Made combo boxes for the class filter at the top of the build list, attributes in the advanced generator and base item selection in the crafting window searchable. Click on the box and just type away, the drop down list will be filtered by what you type (backspace works without selecting the filter text box too). (@brather1ng)
+* Added support for [Tawhoa, Forest's Strength](http://pathofexile.gamepedia.com/Tawhoa,_Forest%27s_Strength), which increases Strength by a %. This change will show up in the character sheet. (@inputusernamehere)
 
 ### Bug fixes
 
