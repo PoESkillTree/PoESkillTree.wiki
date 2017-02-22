@@ -21,3 +21,4 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 * Fixed portable installations not using relative build save paths and therefore not really being portable. (#410, @brather1ng)
 * Fixed attribute filter not being reapplied when cleared while Regex is enabled. (#425, @brather1ng)
 * Fixed a bug where the character sheet was cut off for some users. (#376/#431, @MLanghof)
+* Fixed a bug where images of dragged items would be misplaced when using UI scaling. (#437, @brather1ng)
