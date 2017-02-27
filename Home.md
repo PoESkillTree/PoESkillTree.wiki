@@ -4,6 +4,7 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 ## Changes since last release
 
 ### Features and Changes
+
 * Ctrl+F sets focus and selects all text  in the searchbox. (@spaceogre)
 * Cut/Copy/Paste build context menu entries and keyboard shortcuts additionally work with the actual clipboard. Builds are stored in the clipboard as XML text. (@brather1ng)
   * This can be used for build sharing: Copy a build from the program and paste the text somewhere online. Others can then paste that text into the program.
@@ -13,6 +14,7 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 * Added support for [Tawhoa, Forest's Strength](http://pathofexile.gamepedia.com/Tawhoa,_Forest%27s_Strength), which increases Strength by a %. This change will show up in the character sheet. (#429, @inputusernamehere)
 * Added support for poeplanner.com URLs and shortened Goo.gl URLs and made the URL parsing much more robust. (#433, @madhex)
 * Improved item and gem data and item images. Most of this is under the hood, the only thing you may notice is that item images are sharper. (#435, @brather1ng)
+* Added unique item crafting (accessible via a new button on the equipment tab). Made various improvements to magic/rare item crafting. (#436, @brather1ng)
 
 ### Bug fixes
 
