@@ -43,6 +43,8 @@ A Passive Skill Tree and Character Planner for Path of Exile
     * Share the build file itself: Others can import it by opening the file with PoESkillTree (double click the file).
     * Share the build file as text: Copy a build (press Ctrl+C or right click -> Copy) and paste it somewhere. Others can then copy the pasted text and paste it into the program (select a build or folder in PoESkillTree and press Ctrl+V or right click -> Paste).
   * Check the context menu of builds for more options
+* Let PoESkillTree help you in creating trees:
+  * The Skill Tree Generator can create trees based on constraints set by you. Go to `Nodes -> Skill Tree Generator` to find out more.
 * Hotkeys
   * To see available hotkeys, go to `Help -> Hotkeys` or check the menu/context menu entry in question.
 * GUI
