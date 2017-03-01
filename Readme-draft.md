@@ -12,21 +12,21 @@ A Passive Skill Tree and Character Planner for Path of Exile
 |TODO update|
 ---
 
-* URL Improvements
-  * PoEBuilder, PoEURL and TinyURL parsing
-  * Button to change current tree link to PoEURL link
-  * Enter in URL to load build
-* Hotkeys
-* GUI Improvements
-  * Hide sidebars
-  * Drag&Drop in builds list
-  * New Look and the ability to choose color theme
-  * And lots of other changes and updates
+* Import build URLs from:
+  * PoEBuilder
+  * PoEURL
+  * TinyURL
+  * |TODO update list with all|
+* Export build to PoEURL link
 * Character Sheet: DPS and Defensive calculations
 * Tree comparison: Compare current tree with a saved one
-* Performance improvements
-
-* To see available hotkeys, go to `Help -> Hotkeys` or check the menu/context menu entry in question.
+* Craft items and equip them
+* Hotkeys
+  * To see available hotkeys, go to `Help -> Hotkeys` or check the menu/context menu entry in question.
+* GUI
+  * Hide sidebars
+  * Drag&Drop in builds list
+  * Ability to choose color theme
 
 ## Install/Update
 
