@@ -64,7 +64,7 @@ Note: Both these options require that you can access the official Path of Exile 
 ## Help/Issues
 
 * For help please check these links:
-  * [thread in the official forum](https://www.pathofexile.com/forum/view-thread/996805/)
+  * [Thread in the official forum](https://www.pathofexile.com/forum/view-thread/996805/)
   * [Wiki on Github](https://github.com/EmmittJ/PoESkillTree/wiki)
   * [Open and closed issues on GitHub](https://github.com/EmmittJ/PoESkillTree/issues?utf8=%E2%9C%93&q=is%3Aissue)
 * If you find any bugs/faults please report it here on GitHub
