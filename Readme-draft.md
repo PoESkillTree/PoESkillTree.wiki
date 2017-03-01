@@ -20,18 +20,29 @@ A Passive Skill Tree and Character Planner for Path of Exile
   * |TODO update list with all|
 * Export build to PoEURL link
 * Character Sheet: DPS and Defensive calculations
-* Tree comparison: Compare current tree with a saved one
-* Equipment
+* Tree comparison: Compare current tree with the tree of a saved build
+* Build organization
+  * Builds are organized in folders
+  * Drag&Drop builds to reorder them and move them between folders
+  * Filter by character class, ascendancy class and name
+  * Edit name, note, account and character name by right click -> Edit
+  * Builds are saved as individual files. Open the root folder by clicking `File -> Open build directory`. Edit the location in `Edit -> Settings -> Build save path`.
+  * Share build files with others:
+    * Share the build file itself: Others can import it by opening the file with PoESkillTree (double click the file).
+    * Share the build file as text: Copy a build (press Ctrl+C or right click -> Copy) and paste it somewhere. Others can then copy the pasted text and paste it into the program (select a build or folder in PoESkillTree and press Ctrl+V or right click -> Paste).
+  * Check the context menu of builds for more options
+* Character planning
+  * Accessible by clicking on "Equipment" in the top right corner
   * Change your character's equipped items
   * Organize imported and crafted items in a stash
   * Import character inventories and stash tabs
   * Craft rare and unique items
+  * Inventory is saved per build, stash is shared between all builds
 * Hotkeys
   * To see available hotkeys, go to `Help -> Hotkeys` or check the menu/context menu entry in question.
 * GUI
   * Hide sidebars
-  * Drag&Drop in builds list
-  * Ability to choose color theme
+  * Ability to choose color theme (`View -> Theme` and `View -> Accent`)
 
 ## Install/Update
 
