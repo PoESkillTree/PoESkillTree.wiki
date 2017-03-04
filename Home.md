@@ -5,6 +5,10 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 
 ### Features and Changes
 
+- Add support for foiled uniques (relics) (@brather1ng)
+- Update items, uniques and gems for 2.6.0 (@brather1ng)  
+  (uniques are only partially updated, as we use the wiki as source)
+
 ### Bug Fixes
 
 - Fixed a crash occurring when opening and closing the skill tree generator window and then running a generator directly from its menu entry (#443, @brather1ng)
