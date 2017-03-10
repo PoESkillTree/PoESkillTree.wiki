@@ -8,6 +8,8 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 - Add support for foiled uniques (relics) (@brather1ng)
 - Update items, uniques and gems for 2.6.0 (@brather1ng)  
   (uniques are only partially updated, as we use the wiki as source)
+- Improved German translation (#447, @Chelyocarpus)
+- Added zh-TW translation (#445, @Chuanhsing)
 
 ### Bug Fixes
 
