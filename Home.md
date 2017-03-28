@@ -5,6 +5,7 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 
 ### Features and Changes
 
+- You can now edit the gems of items in your inventory and stash. Go to the Equipment tab and double click (or right click) items. (#451, @brather1ng)
 - Add support for foiled uniques (relics) (@brather1ng)
 - Update items, uniques and gems for 2.6.0 (@brather1ng)  
 - Improved German translation (#447, @Chelyocarpus)
