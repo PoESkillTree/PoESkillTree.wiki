@@ -10,6 +10,7 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 - Update items, uniques and gems for 2.6.0 (@brather1ng)  
 - Improved German translation (#447, @Chelyocarpus)
 - Added zh-TW translation (has to be selected after installation) (#445, @Chuanhsing)
+- Names of rare crafted items can be edited (@brather1ng)
 
 ### Bug Fixes
 
