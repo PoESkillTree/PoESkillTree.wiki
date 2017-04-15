@@ -2,15 +2,9 @@
 
 A Passive Skill Tree and Character Planner for Path of Exile
 
-|TODO new Screenshot(s)|
----
-
-![](https://cloud.githubusercontent.com/assets/381657/5123351/e9985f18-70aa-11e4-9cc7-250bade5f481.png)
+![](https://github.com/EmmittJ/PoESkillTree/wiki/images/tree.png)
 
 ## Features
-
-|TODO update|
----
 
 * Import build URLs from:
   * PoEBuilder
@@ -109,7 +103,6 @@ Note: Both these options require that you can access the official Path of Exile 
 
 ## Screenshots
 
-|TODO new Screenshots|
----
-
-![](https://cloud.githubusercontent.com/assets/381657/5124182/64ca624a-70b4-11e4-9a8e-f63323c8dea3.png)
+![](https://github.com/EmmittJ/PoESkillTree/wiki/images/tree.png)
+![](https://github.com/EmmittJ/PoESkillTree/wiki/images/equipment.PNG)
+![](https://github.com/EmmittJ/PoESkillTree/wiki/images/treeGen.png)
