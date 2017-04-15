@@ -106,3 +106,4 @@ Note: Both these options require that you can access the official Path of Exile 
 ![](https://github.com/EmmittJ/PoESkillTree/wiki/images/tree.png)
 ![](https://github.com/EmmittJ/PoESkillTree/wiki/images/equipment.PNG)
 ![](https://github.com/EmmittJ/PoESkillTree/wiki/images/treeGen.png)
+![](https://github.com/EmmittJ/PoESkillTree/wiki/images/gems.png)
