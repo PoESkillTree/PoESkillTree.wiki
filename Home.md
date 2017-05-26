@@ -11,6 +11,7 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 - Improved German translation (#447, @Chelyocarpus)
 - Added zh-TW translation (has to be selected after installation) (#445, @Chuanhsing)
 - Names of rare crafted items can be edited (@brather1ng)
+- Updated mods for rare item crafting (now based directly on the game data). Stats are now translated while crafting (fixes issues with e.g. Ventor's Gamble) (#465/#466, @brather1ng)
 
 ### Bug Fixes
 
