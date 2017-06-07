@@ -19,3 +19,4 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 - Fixed a crash when opening a build that has nodes tagged that no longer exist (#439, @brather1ng)
 - Fixed two crashes related to invalid information stored in build files (#449, @brather1ng)
 - Fixed the advanced tree generator using a lot of memory when running many iterations (#440, @brather1ng)
+- Fixed an issue where the skill tree could clip into its bounding box (@MLanghof)
