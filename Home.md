@@ -8,3 +8,4 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 ### Bug Fixes
 
 - Fix crash on importing Harbinger item parts
+- Fix crash when trying to craft unique jewels
