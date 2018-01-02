@@ -11,3 +11,4 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 - Fix crash when trying to craft unique jewels
 - Fix copy & pasting a build creating a copy that could be reverted to the copied build's name (#490)
 - Fix auto-updater (from this release onwards to new ones) (#498)
+- Fix master crafted flat armour being used instead of the innate defense of bases when crafting rare items (#495)
