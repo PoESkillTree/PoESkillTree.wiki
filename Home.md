@@ -5,7 +5,7 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 
 - Behind the scenes:
   - Use GGPK data for base items instead of relying on the Wiki API
-  - Update Wiki API accesses for unique data to Cargo API
+  - Update Wiki API accesses for to use Cargo instead of Semantic MediaWiki API
 
 ### Bug Fixes
 
