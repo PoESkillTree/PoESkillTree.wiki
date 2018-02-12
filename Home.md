@@ -3,9 +3,11 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 
 ## Changes since last release
 
+- The program now requires .NET 4.5.2 (or higher) instead of .NET 4.5
 - Behind the scenes:
   - Use GGPK data for base items instead of relying on the Wiki API
   - Update Wiki API accesses for to use Cargo instead of Semantic MediaWiki API
+  - Started implementing a new computation system, though this is not used anywhere in the program yet.
 
 ### Bug Fixes
 
