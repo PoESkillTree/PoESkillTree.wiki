@@ -3,6 +3,7 @@ The update release is most frequent kind of release. Its purpose is to simply ac
 
 Required steps:
 * Edit *Properties\Version.resx* and set *ProductVersion* to reflect new version.
+  * If the game version changed, update *GGGPatchVersion* too.
 * Run *dist-release.bat* from *WPFSKillTree* project directory to create release package (Setup package will be created in *WPFSKillTree\dist* directory).
   * script can be added to **External Tools...** of Visual Studio with **Command** set to *$(SolutionDir)WPFSkillTree\dist-release.bat*, **Initial Directory** set to *$(SolutionDir)WPFSkillTree* and **Use Output window** checked.
 * In **Team Explorer** use **Commit** and **Sync** to push source code of release to GitHub repository.
