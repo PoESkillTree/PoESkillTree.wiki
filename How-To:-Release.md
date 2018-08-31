@@ -23,6 +23,6 @@ Required steps:
   * Product name must contain "PoESkillTree" string (case-insensitive) for "Check for Updates" function to work.
 * Continue with steps required for **Update release**.
 
-***
-Regarding, version strings and Git tags. They should not contain underscores (_). Underscore in front of letter in Label element of AboutWindow.xml is not displayed.
-So pre-releases or release canditates should be tagged X.Y.Zpre1, X.Y.Zpre2 or X.Y.Zrc1 and such (no underscores and dashes).
+## Version naming
+
+The version format used for *ProductVersion* (and therefore also git tags) must follow semantic versioning, i.e. consist of Major, Minor and Patch version. For pre-releases, add a hyphen (`-`) followed by the pre-release type (any string not containing `.` or `-`) and optionally a dot and the pre-release version index, e.g. 3.0.0-alpha or 3.0.0-alpha.1 (this is a bit restricted compared to semantic versioning to simplify parsing).
