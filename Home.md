@@ -7,4 +7,4 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 
 ### Bug fixes
 
-- Fix Russian locale crashing on startup (#528)
+- Fix only two mods being available for Abyss Jewel crafting
