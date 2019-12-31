@@ -5,5 +5,8 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 
 ### General
 
+- The passive tree now supports jewels. This includes drawing socketed jewels with their radius and highlighting nodes in radius when hovering. It also supports Intuitive Leap (#214).
+- Import items is now a full character importer. It can import items, skills, passive trees and jewels, and supports both public and private profiles. (#543)
+- The menu and other commands have been reorganized into a ribbon control and been improved in general. (#547)
 
 ### Bug fixes
