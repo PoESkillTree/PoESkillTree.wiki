@@ -1,8 +1,8 @@
 ### UI overview
 
-You can find the generator under the menu at "Tools -> Nodes -> Skill Tree Generator". In the window are some general settings and a tab for every different solver. "Advanced" contains the new functionality.
+You can find the generator under the menu at *Home -> Tools -> Passive tree Generator*. In the window are some general settings and a tab for every different solver. "Advanced" contains the new functionality.
 
-In the "Advanced" tab, "Attributes" is for the raw attributes, "Pseudo Attributes" is for combined raw attributes, "Combined Attributes" will later be for stuff including the gear and "Settings" contains settings related to which raw attributes are calculated into pseudo attributes atm. One thing worth pointing out is that keystones will only be included in solutions if they are check-tagged (so if you check Phase Acro but not Acro and click "Run", it will give you an error because the tree is disconnected).
+In the "Advanced" tab, "Attributes" is for the raw attributes, "Pseudo Attributes" is for combined raw attributes and "Settings" contains settings related to which raw attributes are calculated into pseudo attributes atm. One thing worth pointing out is that keystones will only be included in solutions if they are check-tagged (so if you check Phase Acro but not Acro and click "Run", it will give you an error because the tree is disconnected).
 
 ### "Optimize existing tree" use case
 
