@@ -1,6 +1,6 @@
 ## Copying builds from a version 2.4.0 or higher release
 
-First, find your old version's build folder: Edit -> Settings -> Build Save Path
+First, find your old version's build folder: *Edit -> Open build directory* or *Edit -> Options -> Build Save Path*
 
 Then, either copy the folder to another place and set that new location as your new version's build folder, or change your new version's build folder to this one (builds may not be useable with your old version again in this case).
 
