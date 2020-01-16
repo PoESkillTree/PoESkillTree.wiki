@@ -9,6 +9,7 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 - Import items is now a full character importer. It can import items, skills, passive trees and jewels, and supports both public and private profiles. (#543)
 - The menu and other commands have been reorganized into a ribbon control and been improved in general. (#547)
 - PoB pastebins can now be imported (#544)
+- There is now a new Skills tab next to Equipment. It serves as a more intuitive alternative to the "Edit Socketed Gems" dialog on inventory slots. (#552)
 
 ### Bug fixes
 
