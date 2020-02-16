@@ -14,3 +14,4 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 ### Bug fixes
 
 - Fix Poeplanner URL parsing
+- Fix weapon class specific crit multi mods not being counted for the Advanced Generator's crit multi pseudo attribute. (#555)
