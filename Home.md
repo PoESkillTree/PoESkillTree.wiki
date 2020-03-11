@@ -7,5 +7,3 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 
 
 ### Bug fixes
-
-- Fixed a bug related to enabling/disabling secondary skills that stopped the PoB importer from working
