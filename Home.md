@@ -10,6 +10,7 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 - The menu and other commands have been reorganized into a ribbon control and been improved in general. (#547)
 - PoB pastebins can now be imported (#544)
 - There is now a new Skills tab next to Equipment. It serves as a more intuitive alternative to the "Edit Socketed Gems" dialog on inventory slots. (#552)
+- Computation Alpha: Improved skills support, support secondary skills and support socketed gem modifiers (#556)
 
 ### Bug fixes
 
