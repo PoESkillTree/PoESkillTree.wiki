@@ -9,3 +9,5 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 
 ### Bug fixes
 
+- Fix exception when downloading live skill tree data (#560)
+
