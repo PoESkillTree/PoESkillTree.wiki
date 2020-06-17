@@ -5,10 +5,4 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 
 ### General
 
-- Added Polish translation (#562, @Traf27)
-- Updated Russian translation (#561, @unchase)
-
 ### Bug fixes
-
-- Fixed exception when downloading live skill tree data (#560)
-
