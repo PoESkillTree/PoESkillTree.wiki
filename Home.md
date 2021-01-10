@@ -6,3 +6,5 @@ PoESkillTree - A Passive Skill Tree Planner for Path of Exile
 ### General
 
 ### Bug fixes
+
+- Fix stash tab list import (#565)
